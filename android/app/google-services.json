@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619455508268",
+    "project_id": "dompet-mahasiswa-uas",
+    "storage_bucket": "dompet-mahasiswa-uas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619455508268:android:b2a09cdd4db8cec9f64689",
+        "android_client_info": {
+          "package_name": "com.example.dompet_mahasiswa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPqgNl9Sra5onbj9XimrDArvM3GdQRtYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
